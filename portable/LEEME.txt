@@ -1,0 +1,28 @@
+Kuepaloni - versión portable
+============================
+
+Convierte imágenes WebP a PNG.
+
+Cómo usarlo
+-----------
+1. Abre Kuepaloni.exe. No necesita instalación.
+2. Arrastra una o varias imágenes .webp a la ventana.
+   También puedes soltarlas directamente sobre Kuepaloni.exe.
+
+El PNG se guarda en la misma carpeta que el original. El WebP original se
+conserva, y nunca se reemplaza un PNG que ya exista: en ese caso el nuevo se
+llama, por ejemplo, «foto (2).png».
+
+Portable
+--------
+Es un solo archivo y no instala nada. Puedes copiarlo a cualquier carpeta o a
+una memoria USB. Para quitarlo, bórralo.
+
+Requiere Windows 10 u 11 de 64 bits.
+
+La primera vez que lo abras, Windows puede mostrar el aviso «Windows protegió
+su PC» porque el programa no está firmado. Elige «Más información» y después
+«Ejecutar de todas formas».
+
+Licencia MIT (ver LICENSE.txt)
+https://github.com/vgarcias/Kuepaloni

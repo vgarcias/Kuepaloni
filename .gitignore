@@ -1,0 +1,22 @@
+# Compilación y paquetes generados
+/app/target/
+/dist/
+
+# Imágenes y capturas de prueba
+/app/shots/
+
+# Archivos de trabajo de Craft Anything (no forman parte del programa)
+/agent-session.jsonl
+/build-activity.log
+/craft.json
+/feed.json
+/usage.json
+/capture/
+/checks/
+/inbox/
+/investigation.cany/
+/pinned/
+/reference/
+
+# Volcados de la terminal
+*.stackdump

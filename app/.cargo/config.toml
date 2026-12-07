@@ -1,0 +1,4 @@
+# Versión portable: el .exe lleva dentro el runtime de Visual C++, así funciona
+# con solo copiarlo a cualquier Windows, sin instalar nada.
+[target.'cfg(all(windows, target_env = "msvc"))']
+rustflags = ["-C", "target-feature=+crt-static"]
