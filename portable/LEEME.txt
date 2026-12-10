@@ -1,15 +1,15 @@
 Kuepaloni - versión portable
 ============================
 
-Convierte imágenes WebP a PNG.
+Convierte imágenes WebP y AVIF a PNG.
 
 Cómo usarlo
 -----------
 1. Abre Kuepaloni.exe. No necesita instalación.
-2. Arrastra una o varias imágenes .webp a la ventana.
+2. Arrastra una o varias imágenes .webp o .avif a la ventana.
    También puedes soltarlas directamente sobre Kuepaloni.exe.
 
-El PNG se guarda en la misma carpeta que el original. El WebP original se
+El PNG se guarda en la misma carpeta que el original. El archivo original se
 conserva, y nunca se reemplaza un PNG que ya exista: en ese caso el nuevo se
 llama, por ejemplo, «foto (2).png».
 

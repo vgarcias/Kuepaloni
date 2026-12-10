@@ -77,7 +77,7 @@ impl Queue {
         std::thread::spawn(move || {
             for i in indices {
                 let src = q.items.lock().unwrap()[i].src.clone();
-                let status = match convert::convert_webp_to_png(&src) {
+                let status = match convert::convert_to_png(&src) {
                     Ok(dst) => Status::Done(dst),
                     Err(e) => Status::Failed(e),
                 };
@@ -295,7 +295,7 @@ impl App {
         ui.add_space(6.0);
         ui.label(
             RichText::new(
-                "Arrastra una o varias imágenes .webp a esta ventana. \
+                "Arrastra una o varias imágenes .webp o .avif a esta ventana. \
                  El PNG se guarda en la misma carpeta y el original se conserva.",
             )
             .color(MUTED),
@@ -336,7 +336,7 @@ impl App {
         p.text(
             rect.center() + Vec2::new(0.0, 16.0),
             egui::Align2::CENTER_CENTER,
-            "Arrastra aquí tus imágenes WebP",
+            "Arrastra aquí tus imágenes WebP o AVIF",
             FontId::proportional(14.0),
             if hovering { ACCENT } else { MUTED },
         );
@@ -504,17 +504,17 @@ fn secondary_button(text: &str) -> egui::Button<'static> {
         .corner_radius(CornerRadius::same(8))
 }
 
-/// Dos etiquetas «WEBP → PNG» dibujadas a mano.
+/// Dos etiquetas «WEBP · AVIF → PNG» dibujadas a mano.
 fn badges(ui: &mut egui::Ui, scale: f32) {
     let h = 34.0 * scale;
-    let (rect, _) = ui.allocate_exact_size(Vec2::new(200.0 * scale, h), egui::Sense::hover());
+    let (rect, _) = ui.allocate_exact_size(Vec2::new(250.0 * scale, h), egui::Sense::hover());
     let p = ui.painter();
     let font = FontId::proportional(15.0 * scale);
-    let left = egui::Rect::from_min_size(rect.min, Vec2::new(72.0 * scale, h));
-    let right = egui::Rect::from_min_size(rect.min + Vec2::new(122.0 * scale, 0.0), Vec2::new(64.0 * scale, h));
+    let left = egui::Rect::from_min_size(rect.min, Vec2::new(122.0 * scale, h));
+    let right = egui::Rect::from_min_size(rect.min + Vec2::new(172.0 * scale, 0.0), Vec2::new(64.0 * scale, h));
     p.rect_filled(left, 8.0 * scale, WEBP);
     p.rect_filled(right, 8.0 * scale, ACCENT);
-    p.text(left.center(), egui::Align2::CENTER_CENTER, "WEBP", font.clone(), Color32::WHITE);
+    p.text(left.center(), egui::Align2::CENTER_CENTER, "WEBP · AVIF", font.clone(), Color32::WHITE);
     p.text(right.center(), egui::Align2::CENTER_CENTER, "PNG", font, Color32::WHITE);
     let y = rect.center().y;
     let a = egui::pos2(left.right() + 10.0 * scale, y);

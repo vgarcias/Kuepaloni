@@ -4,21 +4,21 @@
 
 # Kuepaloni
 
-Convierte imágenes **WebP a PNG** en Windows. Arrastras los archivos a la ventana y el PNG aparece junto al original.
+Convierte imágenes **WebP y AVIF a PNG** en Windows. Arrastras los archivos a la ventana y el PNG aparece junto al original.
 
 <p align="center">
   <img src="docs/captura.png" width="420" alt="Ventana de Kuepaloni">
 </p>
 
-- El PNG se guarda en la misma carpeta que el WebP.
-- El WebP original se conserva.
+- El PNG se guarda en la misma carpeta que la imagen original.
+- El archivo original (WebP o AVIF) se conserva.
 - Nunca reemplaza un PNG que ya exista: el nuevo se llama, por ejemplo, `foto (2).png`.
-- Conserva la transparencia.
+- Conserva la transparencia. Los AVIF de 10 o 12 bits se guardan como PNG de 16 bits, sin perder profundidad de color.
 
 ## Uso
 
 1. Abre `Kuepaloni.exe`.
-2. Arrastra una o varias imágenes `.webp` a la ventana. También puedes soltarlas sobre el `.exe`.
+2. Arrastra una o varias imágenes `.webp` o `.avif` a la ventana. También puedes soltarlas sobre el `.exe`.
 
 ## Versión portable
 
